@@ -9,7 +9,7 @@ This is an article outlining some of the key areas important for non-profit orga
 # 2. Data Input Cleanliness
 ### You may want to create data validation rules to reduce data input errors (i.e. "Email address must contain @")
 ### Consider using mandatory fields and reduce free text fields to reduce 'noise'
-### Consider using duplication rules to avoid duplications in the system
+### Consider using duplication rules to avoid duplications in the system - Cloudingo is a useful tool to manage duplicates
 
 # 3. GDPR 
 ### Consult your organisations Data Protection Officer to ensure appropriate GDPR processes are in place
@@ -44,7 +44,7 @@ e) Regular auditing of unused fields
 # 10. An Effective Data Strategy
 ### Crucial to maintaining an effective data system and to generate impactful and reliable data is your overarching data strategy. Included within this are the key roles and responsibilities of those inputting, organising and managing, and using and benefiting from your data.
 
-**# Some Useful Tools for Data Quality and Management:**
+# Some Useful Tools for Data Quality and Management:**
 
 Data Management Best Practice Guide - https://help.salesforce.com/s/articleView?id=000393223&type=1 
 Manage Duplicate Records - https://help.salesforce.com/s/articleView?id=sf.managing_duplicates_overview.htm&type=5
