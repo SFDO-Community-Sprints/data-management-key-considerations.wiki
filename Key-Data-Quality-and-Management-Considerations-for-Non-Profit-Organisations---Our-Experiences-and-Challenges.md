@@ -44,5 +44,18 @@ e) Regular auditing of unused fields
 # 10. An Effective Data Strategy
 ### Crucial to maintaining an effective data system and to generate impactful and reliable data is your overarching data strategy. Included within this are the key roles and responsibilities of those inputting, organising and managing, and using and benefiting from your data.
 
+**# Some Useful Tools for Data Quality and Management:**
+
+Data Management Best Practice Guide - https://help.salesforce.com/s/articleView?id=000393223&type=1 
+Manage Duplicate Records - https://help.salesforce.com/s/articleView?id=sf.managing_duplicates_overview.htm&type=5
+Duplicate Rules - https://help.salesforce.com/s/articleView?id=sf.duplicate_rules_overview.htm&type=5
+https://www.youtube.com/watch?v=GKq1i9YpqPQ
+Generating a Screen Flow - https://docs.google.com/document/d/1ovRHO8z7PTcLOD9MmVm-dJixSKE9l40on_QiksMZyQk/edit?usp=sharing
+https://www.salesforce.org/nonprofit/solutions/nonprofit-operations/
+Data quality trailhead module - https://trailhead.salesforce.com/content/learn/modules/data_quality
+Data quality blog - https://www.salesforce.org/blog/data-quality-process/
+How Admins can improve data quality - https://www.youtube.com/watch?v=wAXQogwg0eA
+Managing Duplicates - https://www.youtube.com/watch?v=aBi0uMvc__I
+Best practice for data governance & stewardship - https://www.salesforce.com/video/1779731/
 
 
